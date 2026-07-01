@@ -14,10 +14,10 @@ A proposta foi iniciar com uma estrutura simples da página e, conforme novos co
 
 Desenvolver uma réplica da Home da Hashtag Treinamentos utilizando apenas os conceitos estudados durante o curso, praticando:
 
-* Estruturação de páginas web
-* Organização semântica do HTML
-* Criação e estilização de interfaces
-* Aplicação de boas práticas de desenvolvimento Front-End
+- Estruturação de páginas web
+- Organização semântica do HTML
+- Criação e estilização de interfaces
+- Aplicação de boas práticas de desenvolvimento Front-End
 
 ---
 
@@ -31,12 +31,30 @@ Foram desenvolvidas as estruturas principais da Home utilizando conceitos básic
 
 Implementações:
 
-* Estrutura inicial da página
-* Organização de textos e elementos
-* Criação das seções principais
-* Reprodução da estrutura visual da Home
+- Estrutura inicial da página
+- Organização de textos e elementos
+- Criação das seções principais
+- Reprodução da estrutura visual da Home
 
 Nesta etapa, elementos ainda não estudados foram representados de forma provisória para serem aprimorados nos próximos módulos.
+
+---
+
+## 🎨 Etapa 2 - Introdução ao CSS
+
+Nesta fase o projeto recebeu sua primeira camada de estilização.
+
+Foram aplicados conceitos iniciais de CSS para aproximar o projeto do site original.
+
+Implementações:
+
+- Estilização de textos
+- Alteração de cores
+- Ajustes de tamanhos
+- Formatação de elementos
+- Primeiros ajustes de layout
+
+Também foi utilizado o inspetor do navegador para analisar estruturas e entender como uma página profissional é construída.
 
 ---
 
