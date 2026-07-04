@@ -58,6 +58,58 @@ Também foi utilizado o inspetor do navegador para analisar estruturas e entende
 
 ---
 
+## 🧩 Etapa 3 - Aprofundando no HTML
+
+Com novos conhecimentos de HTML, o projeto recebeu uma estrutura mais completa e organizada.
+
+Foram adicionados elementos semânticos e componentes avançados.
+
+Conceitos aplicados:
+
+- `header`
+- `nav`
+- `main`
+- `section`
+- `article`
+- `aside`
+- `footer`
+
+Também foram utilizados:
+
+- Citações (`blockquote`, `q`, `cite`)
+- Informações de contato (`address`)
+- Datas (`time`)
+- Código (`code`, `pre`, `kbd`, `samp`)
+- Formulários
+- Tabelas
+- IFrames
+- Organização com `div` e `span`
+
+---
+
+## ✨ Etapa 4 - Aprofundando no CSS
+
+Última etapa de evolução do projeto, focada em deixar o layout mais próximo de uma página real.
+
+Foram aplicados conceitos avançados de estilização:
+
+- Especificidade no CSS
+- Box Model
+- Espaçamentos
+- Dimensões e unidades
+- Herança de estilos
+- Seletores
+- Pseudo-classes
+- Pseudo-elementos
+- Sombras
+- Bordas arredondadas
+- Posicionamento de elementos
+- Backgrounds personalizados
+
+O objetivo foi melhorar a experiência visual e tornar a página mais profissional.
+
+---
+
 # 👨‍💻 Autor
 
 **Fernando Paiva**
